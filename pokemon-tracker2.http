@@ -1,0 +1,6 @@
+@pokemon_tracker2_HostAddress = http://localhost:5059
+
+GET {{pokemon_tracker2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
