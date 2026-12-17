@@ -30,22 +30,22 @@ namespace pokemon_tracker2.Repositories
 
         public async Task<Pokemon> AddAsync(Pokemon pokemon)
         {
-            _db.Pokemons.Add(pokemon);
+            await _db.Pokemons.AddAsync(pokemon);
 
-            _db.SaveChangesAsync();
+            await _db.SaveChangesAsync();
             return pokemon;
         }
 
         public async Task UpdateAsync(Pokemon pokemon)
         {
             _db.Pokemons.Update(pokemon);
-            _db.SaveChangesAsync();
+            await _db.SaveChangesAsync();
         }
 
         public async Task DeleteAsync(Pokemon pokemon)
         {
             _db.Pokemons.Remove(pokemon);
-            _db.SaveChangesAsync();
+           await _db.SaveChangesAsync();
         }
     }
 }
