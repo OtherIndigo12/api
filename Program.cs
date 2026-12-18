@@ -18,14 +18,13 @@ builder.Services.AddScoped<IPokemonServices, PokemonServices>();
 
 builder.Services.AddCors(options =>
 {
-
     options.AddPolicy("Frontend", policy =>
     {
         policy.WithOrigins("http://localhost:3000")
         
-         .AllowAnyHeader()
+        .AllowAnyHeader()
         
-         .AllowAnyMethod();
+        .AllowAnyMethod();
     });
 });
 
